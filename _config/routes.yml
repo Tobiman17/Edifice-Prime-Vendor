@@ -1,0 +1,14 @@
+---
+Name: edificeprimeroutes
+After: framework/_config/routes#coreroutes
+---
+SilverStripe\Control\Director:
+  rules:
+    'wunderform': 'NoirAtelier\EdificePrime\Item\WunderFormController'
+    'wundernewsletterform': 'NoirAtelier\EdificePrime\Item\WunderNewsletterFormController'
+    'wundertest': 'NoirAtelier\EdificePrime\Test\WunderTestController'
+NoirAtelier\EdificePrime\Item\WunderFormController:
+  url_segment: 'wunderform'
+NoirAtelier\EdificePrime\Item\WunderNewsletterFormController:
+  url_segment: 'wundernewsletterform'
+---

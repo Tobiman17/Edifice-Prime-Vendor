@@ -1,0 +1,30 @@
+---
+Name: edificeprime
+After:
+  - 'seoadminconfig'
+---
+# Colymba fix // todo: remove when fix available on github
+SilverStripe\Admin\LeftAndMain:
+  application_name: 'NoirAtelier Admin'
+  extra_requirements_css:
+    - 'noiratelier/edificeprime:css/WunderAdmin.css'
+    - 'colymba/gridfield-bulk-editing-tools:client/dist/styles/main.css'
+    - 'noiratelier/edificeprime:css/rangefield.css'
+  extra_requirements_javascript:
+    - 'colymba/gridfield-bulk-editing-tools:client/dist/js/main.js'
+    - 'colymba/gridfield-bulk-editing-tools:client/lang/de.js'
+    - 'noiratelier/edificeprime:javascript/rangefield.js'
+SilverStripe\CMS\Model\SiteTree:
+  meta_generator: 'EdificePrime by NoirAtelier'
+SilverStripe\CMS\Controllers\CMSPagesController:
+  menu_priority: 80
+SilverStripe\Admin\SecurityAdmin:
+  menu_priority: 70
+SilverStripe\VersionedAdmin\ArchiveAdmin:
+  menu_priority: 0
+NoirAtelier\SEO\Admin\SEOAdmin:
+  menu_priority: -20
+SilverStripe\SiteConfig\SiteConfigLeftAndMain:
+  menu_priority: -10
+SilverStripe\AssetAdmin\Controller\AssetAdmin:
+  menu_priority: 30

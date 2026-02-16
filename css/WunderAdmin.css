@@ -1,0 +1,753 @@
+@import url('//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css');
+
+table.ss-gridfield-table td.col-WunderIcon {
+	width      : 48px !important;
+	text-align : center !important;
+}
+
+table.ss-gridfield-table td.col-Type {
+	width : 100px !important;
+}
+
+
+#LinkedObjectType {
+	padding : 20px !important;
+}
+
+.valPageType_Content input,
+.valPageType_Images input,
+.valPageType_Teaser input,
+.valPageType_Extra input {
+	display : none !important;
+}
+
+.test {
+	display : none;
+}
+
+.ss-loading-screen .loading-logo .ss-loading-screen:before .ss-loading-screen:after {
+	width      : 100% !important;
+	height     : 100% !important;
+	overflow   : hidden !important;
+	position   : absolute !important;
+	background : transparent url(../icons/NoirAtelier_black.png) no-repeat 50% 50% !important;
+}
+
+.wunderItemDesc {
+	padding-right : 12px;
+}
+
+.pixelCheckboxSetFieldCategoryTitle {
+	width          : 100% !important;
+	clear          : both !important;
+	cursor         : default !important;
+	pointer-events : none !important;
+}
+
+.pixelCheckboxSetFieldCategoryTitle input {
+	display : none !important;
+}
+
+.table tbody tr td {
+	padding : 15px 20px !important;
+}
+
+.icon.icon-16.icon-wunderformsubmissionadmin {
+	background-size     : 100% auto;
+	background-position : 0 0 !important;
+	width               : 18px;
+	height              : 18px;
+}
+
+form table.grid-field__table thead tr td.sortablerowsheading .gridfield-sortablerows {
+	background : rgba(0, 0, 0, 0.7) !important;
+	padding    : 5px 5px 5px 20px;
+	margin     : -20px;
+	color      : #FFF;
+}
+
+#Menu-SilverStripe-CampaignAdmin-CampaignAdmin {
+	display : none !important;
+}
+
+.table tbody tr.even {
+	background : #F7F7F7 !important;
+}
+
+.cms-help__logo {
+	background-color : #000;
+}
+
+.font-icon-silverstripe:before {
+	content         : ' ';
+	width           : 20px;
+	height          : 20px;
+	background      : url(../icons/NoirAtelier_white.png) no-repeat center center;
+	background-size : contain;
+}
+
+
+#Menu-SilverStripe-Reports-ReportAdmin {
+	display : none !important;
+}
+
+#Menu-SilverStripe-CampaignAdmin-CampaignAdmin {
+	display : none !important;
+}
+
+#Menu-SilverStripe-VersionedAdmin-ArchiveAdmin {
+	display : none !important;
+}
+
+.main.col-WunderTitle {
+	display : none !important;
+}
+
+.main.col-WunderPreview {
+	display : none !important;
+}
+
+@media (max-width : 1679px) {
+	.radio.form-check {
+		margin-bottom : 20px;
+	}
+
+	.valPageType_Images,
+	.valPageType_Teaser,
+	.valPageType_Extra {
+		width          : 100% !important;
+		clear          : both !important;
+		cursor         : default !important;
+		pointer-events : none !important;
+		text-transform : uppercase !important;
+		margin-left    : -20px !important;
+		padding-top    : 40px !important;
+	}
+
+	.valPageType_Content {
+		padding-top    : 5px !important;
+		width          : 100% !important;
+		clear          : both !important;
+		margin-bottom  : -30px !important;
+		cursor         : default !important;
+		pointer-events : none !important;
+		text-transform : uppercase !important;
+		margin-left    : -20px !important;
+		height         : 80px !important;
+	}
+}
+
+.form-group:after,
+.form__divider:after {
+	border-bottom : none !important;
+}
+
+
+.grid-field .grid-field__sort:hover {
+	background-color : transparent !important;
+	border           : none !important;
+	cursor           : pointer;
+}
+
+.element-width-container {
+	background-image    : url("../icons/width-0.png");
+	background-repeat   : no-repeat;
+	padding-bottom      : 10px;
+	height              : 100px;
+	padding-left        : 10px;
+	background-position : 10px 10px;
+}
+
+.element-width-container-fluid {
+	background-image    : url("../icons/width-1.png");
+	background-repeat   : no-repeat;
+	padding-bottom      : 20px;
+	height              : 140px;
+	padding-left        : 10px;
+	background-position : 10px 10px;
+}
+
+.literal-heading {
+	padding-left : 10px;
+	padding-top  : 15px;
+}
+
+.widthoption-buttons {
+	margin-top : -65px !important;
+}
+
+.action_import {
+	display : none !important;
+}
+
+.radio.form-check.val0 {
+	margin-bottom : 80px;
+	margin-top    : -130px;
+}
+
+.radio.form-check.val1 {
+	margin-top : 20px;
+}
+
+.notinmenu {
+	opacity : 0.5;
+}
+
+.jstree-leaf.class-SilverStripe_ErrorPage_ErrorPage {
+	display : none !important;
+}
+
+.mce-widget[aria-label="Insert media via URL"] {
+	display : none;
+}
+
+#Form_ItemEditForm_FailedLoginCount_Holder,
+#Form_EditForm_action_addtocampaign {
+	display : none;
+}
+
+.ui-state-default.ui-corner-top[aria-controls="Root_Roles"] {
+	display : none;
+}
+
+.grid-field__title-row span.pagination-records-number {
+	display : none;
+}
+
+#Form_ItemEditForm_Permissions {
+	padding-left : 20px;
+}
+
+#Form_AddForm_PageType .disabled,
+#Form_AddForm_PageType .valSilverStripe_ErrorPage_ErrorPage,
+#Form_AddForm_PageType .valSilverStripe_CMS_Model_VirtualPage,
+#Form_ItemEditForm_DefaultPreviewMode_Holder {
+	display : none !important;
+}
+
+.treedropdownfield .Select-menu-outer,
+.treedropdownfield .Select-menu {
+	max-height : 400px;
+}
+
+.ui-accordion-content.ui-helper-reset.ui-widget-content.ui-corner-bottom.ui-accordion-content-active {
+	width      : 100%;
+	overflow-x : hidden;
+}
+
+/*Switch FIELD*/
+
+.form-switch {
+	display                     : inline-block;
+	cursor                      : pointer;
+	-webkit-tap-highlight-color : transparent;
+}
+
+.form-switch i {
+	position           : relative;
+	display            : inline-block;
+	margin-right       : .5rem;
+	width              : 46px;
+	height             : 26px;
+	background-color   : #E6E6E6;
+	border-radius      : 23px;
+	vertical-align     : text-bottom;
+	-webkit-transition : all 0.3s linear;
+	-o-transition      : all 0.3s linear;
+	transition         : all 0.3s linear;
+}
+
+.form-switch i::before {
+	content            : "";
+	position           : absolute;
+	left               : 0;
+	width              : 42px;
+	height             : 22px;
+	background-color   : #FFF;
+	border-radius      : 11px;
+	-webkit-transform  : translate3d(2px, 2px, 0) scale3d(1, 1, 1);
+	transform          : translate3d(2px, 2px, 0) scale3d(1, 1, 1);
+	-webkit-transition : all 0.25s linear;
+	-o-transition      : all 0.25s linear;
+	transition         : all 0.25s linear;
+}
+
+.form-switch i::after {
+	content            : "";
+	position           : absolute;
+	left               : 0;
+	width              : 22px;
+	height             : 22px;
+	background-color   : #FFF;
+	border-radius      : 11px;
+	-webkit-box-shadow : 0 2px 2px rgba(0, 0, 0, 0.24);
+	box-shadow         : 0 2px 2px rgba(0, 0, 0, 0.24);
+	-webkit-transform  : translate3d(2px, 2px, 0);
+	transform          : translate3d(2px, 2px, 0);
+	-webkit-transition : all 0.2s ease-in-out;
+	-o-transition      : all 0.2s ease-in-out;
+	transition         : all 0.2s ease-in-out;
+}
+
+.form-switch:active i::after {
+	width             : 28px;
+	-webkit-transform : translate3d(2px, 2px, 0);
+	transform         : translate3d(2px, 2px, 0);
+}
+
+.form-switch:active input:checked + i::after {
+	-webkit-transform : translate3d(16px, 2px, 0);
+	transform         : translate3d(16px, 2px, 0);
+}
+
+.form-switch input {
+	display : none;
+}
+
+.form-switch input:checked + i {
+	background-color : #288A00;
+}
+
+.form-switch input:checked + i::before {
+	-webkit-transform : translate3d(18px, 2px, 0) scale3d(0, 0, 0);
+	transform         : translate3d(18px, 2px, 0) scale3d(0, 0, 0);
+}
+
+.form-switch input:checked + i::after {
+	-webkit-transform : translate3d(22px, 2px, 0);
+	transform         : translate3d(22px, 2px, 0);
+}
+
+.form-switch-right-label {
+	line-height    : 26px;
+	display        : inline-block;
+	vertical-align : text-bottom;
+	margin-bottom  : -1px;
+}
+
+/*Checkboxs IMAgES*/
+
+input.checkImg {
+	position : fixed;
+	left     : -100px;
+}
+
+input.checkImg + label[for].checkImg {
+	cursor : pointer;
+}
+
+input.checkImg + label[for].checkImg:after {
+	color               : #7C7C7C;
+	display             : inline-block;
+	width               : 135px;
+	height              : 135px;
+	vertical-align      : middle;
+	text-align          : center;
+	line-height         : 4em;
+	background-position : left;
+	float               : right;
+	margin-left         : 0;
+	margin-right        : 0;
+	margin-bottom       : 0;
+	font-size           : 35px;
+}
+
+
+/*COLOR-OPTION-FIELD*/
+
+.form-widthoption .widthoption,
+.form-color .coloroption {
+	list-style : none;
+	padding    : 0;
+}
+
+.form-widthoption .widthoption li,
+.form-color .coloroption li {
+	cursor        : pointer;
+	float         : left;
+	margin-right  : 15px;
+	margin-bottom : 15px;
+}
+
+.form-widthoption .width-icon {
+	width               : 100px;
+	height              : 100px;
+	margin-top          : 5px;
+	padding             : 0 1rem;
+	-webkit-box-sizing  : content-box;
+	box-sizing          : content-box;
+	outline             : 1px solid #EEE;
+	background-position : center;
+	background-repeat   : no-repeat;
+}
+
+.form-color .color-preview {
+	width      : 80px;
+	height     : 80px;
+	margin-top : 5px;
+	outline    : 2px dashed #C1CAD9;
+}
+
+.gridfield-color-preview {
+	float        : left;
+	margin-right : 8px;
+	width        : 60px;
+	height       : 60px;
+	outline      : 2px dashed #C1CAD9;
+}
+
+.form-widthoption .widthoption,
+.form-color .coloroption label {
+	font-weight : bold;
+	cursor      : pointer;
+}
+
+/* Checked */
+
+.radio_color_field,
+.radio_width_field {
+	display : none !important;
+}
+
+.radio_color,
+.radio_width {
+	position : relative;
+	cursor   : pointer;
+}
+
+input:checked + label[for].radio_color:after {
+	color             : #288A00;
+	font-family       : 'FontAwesome';
+	content           : "\f00c";
+	font-size         : 40px;
+	position          : absolute;
+	top               : 58%;
+	left              : 50%;
+	transform         : translate(-50%, -50%);
+	-webkit-transform : translate(-50%, -50%);
+	-ms-transform     : translate(-50%, -50%);
+}
+
+input:checked + label[for].radio_width:after {
+	color       : #288A00;
+	font-family : 'FontAwesome';
+	content     : "\f00c";
+	font-size   : 40px;
+	position    : absolute;
+	bottom      : 0;
+	right       : 6%;
+}
+
+input + label[for].radio_color:hover,
+input + label[for].radio_width:hover {
+	opacity : 0.8;
+}
+
+input:checked + label[for].radio_color:hover:after,
+input:checked + label[for].radio_width:hover:after {
+	font-family : 'FontAwesome';
+	content     : "\f00c";
+}
+
+.wunderItem-icon {
+	display          : block;
+	background-size  : 100%;
+	width            : 64px;
+	height           : 64px;
+	margin           : 10px 32px;
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderContent.png'); /* fallback */
+}
+
+/* Fallback if generation fails //todo: Check why it fails sometimes */
+.wunderItem-icon-NoirAtelier_App_WunderAccordion {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderAccordion.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderContent {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderContent.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderDivider {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderDivider.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderFilterableTeaser {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderCategory.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderForm {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderForm.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderGallery {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderGallery.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderLogoSlider {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderLogoSlider.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderMap {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderMap.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderNewsTeaser {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderNews.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderSlideshow {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderSlideshow.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderTeam {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderTeam.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderTeaser {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderTeaser.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderProductCategoryOverview {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderProductCategoryOverview.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderProductOverview {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderProductOverview.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderProductSlider {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderProductSlider.png');
+}
+
+.wunderItem-icon-NoirAtelier_App_WunderProductTeaser {
+	background-image : url('/resources/vendor/noiratelier/edificeprime/icons/WunderProductTeaser.png');
+}
+
+.page-icon,
+a .jstree-pageicon {
+	background-position : 0 0 !important;
+	background-image    : url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAABMUlEQVQ4y8WTP0hCYRTFf9+XEPW0fPbSUqJyaDSX5qjGmpoadGp7Le3REg2NLUpBTW/KoNoCpa1BCkwInBpcJChBxKxnwftanuCWf4YuHDgc7r2ce7lXKKUYJIRIpHb7rH11LPNCAnuuoAMbLt/qSIwCyx3QXT0NIIGmY5nHQAnwuNwArl3+BtQ7UHL1RnuEJvDYxwhLjmVqiESqrJSiV7TrJAPG/zfw9JJ8cJY9Cvq17YnxUd9OPCIvc0+zXS/x8DwXy2QLtlJK3Rde1OdXS+2f3Oa7dhAxfKuLC+Hhq7si+VKFyYCX6LQ+5QE0mUz/ec4rQW80bIyxuRYnFPAxE9KpVJ9rQyK2/tONg3LzuzZi2/Pv1bpu+DV5evPQqH20kqLXb5TJtB+YcyyzCCAGfedfT3OtrSu7mh8AAAAASUVORK5CYII=');
+}
+
+.page-icon:before,
+a .jstree-pageicon:before {
+	display : none;
+}
+
+/*.page-icon.class-Page {*/
+/*background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAABkUlEQVQ4y6WTzyttURTHP+c43kuI6+V3N+I8A2Fwy4+eARNKz4AMUM7UYE+eiYj8BSZ3wMmA0R6JyIz0ipEYYMJLCTdJXcnPdBns+yb7apP8XLXqs9bea7W+q5YVj8f5illWz3gnkP+J2lMlxbQNDOpEAGjV7OkYoARoMDyR9wFs4EpJEQZ2gR+as4FlzVHgyvBdnb9JSDgF9j4hoVpJkeoAe0qKxuevtucXAe063ABqNM8rKSK25x8BOEbBL6Df6BEBjjT3A6ua24Fw4pNjFBQAlZrHgIDWiu35DQb3mZM+NlBSzAKzxkQdtufvJ8Y2eOCJ1FeWFFRSuEoKF3CVFO6fUPBgsiM0Pfd3O95bkV84s7xV5Lx35SMTi10ttW5TeWkeAC315c7wxNLCaw3mDb2jh9Hr8FColKmFdQCa68qoKsnJdICM54t5wWpSvjknm/+Oq9saK7iLPRDMDRC92LlLsqp+XwLpb0nYOruNpMXufybbZKWlfGdsZu3m/DrWbX30Gm3PLwaKlRQrANZXz/k/AWeKqtLtL6kAAAAASUVORK5CYII=');*/
+/*}*/
+
+.page-icon.class-SilverStripe_CMS_Model_RedirectorPage {
+	background-image : url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAABUElEQVQ4y6WTP0gCYRjGf/d5UEaHyBVZIFqGhEVDQwkVuRRJBW01dJPbTUZLS1t7DXW0BMFN0SQtUQ1tUUNBg+ESRpBQDZr9o+FsuYNbRM0XXni+5+N5Xp7v45UqlQrNlCSt7C4B3f/QFixTPxTAuk34gXkba/YZoA+YcrXDpwAEULJMfRvIAqqNO4EzG78AJVdnbf7ZiVAAcv+I0GOZelQGcpapJxpVC804cCI0VaKOSWGhGeFq93I1EeAWTQCbdRtYpp4H8i6zPMDq1vFpLKTGVV+bsjYaKgvNSMu1IthmbOydLCfH+qdjkQAAyfGY4hHnGbnex3p7/56dHImwn7kCYCYeZSCohmTAJzQjXcsgNRjw3dw/sZgY4uvnl2CXn7uH66JHGp4rAkotg9vXj0e5/NnrlUVHu7eFnaPLsl9pXZAa3UbnhyxTvwCQml3nP12eZ1/9FxE/AAAAAElFTkSuQmCC');
+}
+
+.ss-gridfield-orderable .col-reorder .handle {
+	padding : 1.5rem 1rem;
+}
+
+.transparent-png {
+	background-repeat   : repeat;
+	background-position : top left;
+	background-image    : url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHg9IjBweCIgeT0iMHB4IiB3aWR0aD0iMTBweCIgaGVpZ2h0PSIxMHB4Ij48cGF0aCBmaWxsPSIjRDZENkQ2IiBkPSJNMCAwSDVWNUgweiIvPjxwYXRoIGZpbGw9IiNENkQ2RDYiIGQ9Ik01IDVIMTBWMTBINXoiLz48L3N2Zz4=);
+	display             : inline-block;
+}
+
+.cms-add-form .radio {
+	padding-left : 3.077rem;
+}
+
+.wunderitem-status-hidden {
+	-webkit-transition : opacity 0.3s;
+	-o-transition      : opacity 0.3s;
+	transition         : opacity 0.3s;
+	opacity            : 0.2;
+}
+
+.wunderitem-status-hidden:hover {
+	opacity : 1;
+}
+
+.menu__icon {
+	background-size : contain !important;
+}
+
+.ss-gridfield-orderable .ss-gridfield-item .col-reorder {
+	padding : 15px 0 !important;
+}
+
+.noUi-value-horizontal {
+	-webkit-transform : translate(-50%, 100%) !important;
+	-ms-transform     : translate(-50%, 100%) !important;
+	transform         : translate(-50%, 100%) !important;
+}
+
+.range__display {
+	min-width : 75px;
+}
+
+.field.CompositeField.togglecomposite .ui-accordion-content {
+	padding : 10px;
+}
+
+.form__field-holder > .iconoptionset > button {
+	font-size  : 2rem;
+	width      : 5rem;
+	text-align : center;
+}
+
+.class-src_Test_WunderTestPage {
+	/*display: none;*/
+}
+
+.pixeloptionset.form-group {
+	padding : 0 1rem;
+}
+
+.pixeloptionset input {
+	display : none;
+}
+
+.pixeloptionset:not(.form-group) {
+	display       : -webkit-box;
+	display       : -ms-flexbox;
+	display       : flex;
+	-ms-flex-wrap : wrap;
+	flex-wrap     : wrap;
+}
+
+.pixeloptionset .category {
+	width      : calc(50% - 2rem) !important;
+	margin     : 1rem;
+	background : #F4F6F8;
+	border     : 1px solid #CED5E1;
+}
+
+.pixeloptionset.form-group > .form__field-holder {
+	margin                  : 0;
+	padding                 : 0;
+	position                : relative !important;
+	max-width               : 100% !important;
+	width                   : 100% !important;
+	-ms-flex-preferred-size : 100% !important;
+	flex-basis              : 100% !important;
+}
+
+.pixeloptionset .category h5 {
+	padding   : 1rem;
+	font-size : 1rem;
+	margin    : 0;
+}
+
+.pixeloptionset .category > .form-check {
+	margin  : 0;
+	padding : 0;
+}
+
+.pixeloptionset .category > .form-check > label {
+	width             : 100%;
+	padding           : 1rem;
+	display           : -webkit-box;
+	display           : -ms-flexbox;
+	display           : flex;
+	-webkit-box-align : center;
+	-ms-flex-align    : center;
+	align-items       : center;
+	cursor            : pointer;
+}
+
+.pixeloptionset .category > .form-check > label:hover,
+.pixeloptionset .category > .form-check > input[type="radio"]:checked + label {
+	background : #D8E4EC;
+}
+
+.pixeloptionset .category > .form-check > label > img {
+	max-width  : 50px;
+	max-height : 50px;
+	margin     : 0.5rem 2rem 0.5rem 0.5rem;
+}
+
+.pixeloptionset .category > .form-check > label > .text > .title {
+	font-weight : 700;
+	display     : block;
+}
+
+@media screen and (max-width : 1000px) {
+	.pixeloptionset .category {
+		width : 100% !important;
+	}
+}
+
+.cms-edit-form .form-group, .form--inline .form-group,
+.ss-insert-link .form__fieldgroup .form-group {
+	max-width : 100%;
+}
+
+.col-WunderIcon,
+.col-WunderTitle {
+	display : table-cell !important;
+}
+
+.col-WunderIcon,
+.col-reorder {
+	vertical-align : middle !important;
+}
+
+.notice-wrap {
+	top : 60px;
+}
+
+.icondropdown-preview {
+	margin  : 0;
+	padding : 0;
+}
+
+.icondropdown-preview i {
+	font-size : 36px;
+}
+
+
+.headingoptionset li {
+	list-style    : none;
+	cursor        : pointer;
+	float         : left;
+	margin-right  : 15px;
+	margin-bottom : 15px;
+}
+
+.headingoptionset li label {
+	position      : relative;
+	display       : inline-block;
+	margin-bottom : .5rem;
+	font-weight   : bold;
+	cursor        : pointer;
+}
+
+.headingoptionset {
+	list-style : none;
+	padding    : 0;
+}
+
+.headingoptionset .text-preview {
+	width           : 80px;
+	height          : 80px;
+	margin-top      : 5px;
+	overflow        : hidden;
+	outline         : 2px dashed #C1CAD9;
+	background      : #FCFCFC;
+	display         : flex;
+	align-items     : center;
+	justify-content : center;
+	position        : relative;
+}
+
+.headingoptionset .text-preview span.tag {
+	display        : block;
+	position       : absolute;
+	background     : #FFF;
+	padding        : 2px;
+	top            : 0;
+	right          : 0;
+	opacity        : 0.8;
+	text-transform : uppercase;
+}

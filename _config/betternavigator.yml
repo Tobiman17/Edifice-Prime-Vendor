@@ -1,0 +1,10 @@
+---
+Name: pixelbetternavigator
+After:
+  - '#betternavigator'
+---
+BetterNavigator:
+  developers:
+    - 'noirAtelierAdmin'
+  translucent: true
+  position: 'left-bottom'

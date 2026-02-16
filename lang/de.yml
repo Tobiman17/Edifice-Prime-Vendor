@@ -1,0 +1,39 @@
+de:
+  SilverStripe\CMS\Controllers\CMSMain:
+    UNPUBLISH_AND_ARCHIVE: 'Seite löschen'
+  NoirAtelier\EdificePrime\Field\GridFieldUnlinkAsDeleteAction:
+    Delete: Löschen
+    RealDelete: 'Aus DB Löschen'
+  NoirAtelier\EdificePrime\Item\FooterLink:
+    PLURALNAME: 'Footer Links'
+    PLURALS:
+      one: 'A Footer Link'
+      other: '{count} Footer Links'
+    SINGULARNAME: 'Footer Link'
+  NoirAtelier\EdificePrime\Item\ThemeColor:
+    PLURALNAME: 'Theme Colors'
+    PLURALS:
+      one: 'A Theme Color'
+      other: '{count} Theme Colors'
+    SINGULARNAME: 'Theme Color'
+  NoirAtelier\EdificePrime\Item\WunderFormController:
+    InvalidRecaptchaError: 'Das reCAPTCHA ist falsch, bitte versuchen Sie es noch einmal.'
+    FieldIsRequiredError: '{field} ist ein Pflichtfeld'
+    ThankYouForYourMessage: 'Vielen Dank für Ihre Nachricht!'
+  NoirAtelier\EdificePrime\Item\WunderItem:
+    PLURALNAME: Elemente
+    PLURALS:
+      one: 'An Element'
+      other: '{count} Elemente'
+    SINGULARNAME: Element
+  NoirAtelier\EdificePrime\Item\WunderItemHolder:
+    PLURALNAME: 'Wunder Item Holders'
+    PLURALS:
+      one: 'A Wunder Item Holder'
+      other: '{count} Wunder Item Holders'
+    SINGULARNAME: 'Wunder Item Holder'
+  NoirAtelier\EdificePrime\Wunder:
+    TypeCategoryContent: Inhaltselemente
+    TypeCategoryExtra: Spezialelemente
+    TypeCategoryImages: Bildelemente
+    TypeCategoryTeaser: Verlinkungselemente

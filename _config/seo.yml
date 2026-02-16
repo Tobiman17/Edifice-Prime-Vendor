@@ -1,0 +1,8 @@
+---
+name: seo
+---
+SilverStripe\SiteConfig\SiteConfig:
+  defaults:
+    UseTitleAsMetaTitle: true
+NoirAtelier\SEO\Admin\SEOAdmin:
+  menu_icon_class: 'font-icon-search'

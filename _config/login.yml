@@ -1,0 +1,7 @@
+---
+Before:
+  - '#login-forms'
+---
+SilverStripe\LoginForms\EnablerExtension:
+  login_themes:
+    - 'noiratelier/edificeprime:noirAtelier-login-forms'

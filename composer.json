@@ -1,0 +1,31 @@
+{
+	"name": "noiratelier/edificeprime",
+	"description": "EdificePrime by NoirAtelier",
+	"type": "silverstripe-vendormodule",
+	"license": "proprietary",
+
+	"require": {
+		"php": "^8.1",
+		"silverstripe/framework": "^6",
+		"silverstripe/login-forms": "^6",
+		"guzzlehttp/guzzle": "^7"
+	},
+
+
+	"autoload": {
+		"psr-4": {
+			"NoirAtelier\\EdificePrime\\": "src/"
+		}
+	},
+
+	"extra": {
+		"expose": [
+			"css",
+			"icons",
+			"javascript"
+		]
+	},
+
+	"minimum-stability": "stable",
+	"prefer-stable": true
+}

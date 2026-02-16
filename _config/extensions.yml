@@ -1,0 +1,24 @@
+---
+Name: edificeprimeextensions
+---
+Silverstripe\SiteConfig\SiteConfig:
+  extensions:
+    - NoirAtelier\EdificePrime\Extension\PixelSiteConfigExtension
+SilverStripe\CMS\Controllers\CMSMain:
+  extensions:
+    - NoirAtelier\EdificePrime\Extension\CMSMainExtension
+SilverStripe\Versioned\VersionedGridFieldItemRequest:
+  extensions:
+    - Silverstripe\BulkUploadExtension\VersionedGridFieldItemRequestExtension
+SilverStripe\Assets\File:
+  extensions:
+    - NoirAtelier\EdificePrime\Extension\FileDataObjectExtension
+PageController:
+  extensions:
+    - NoirAtelier\EdificePrime\Extension\PageControllerExtension
+Page:
+  extensions:
+    - NoirAtelier\EdificePrime\Extension\PageExtension
+SilverStripe\CMS\Model\RedirectorPage:
+  extensions:
+    - NoirAtelier\EdificePrime\Extension\RedirectorPageExtension

@@ -1,0 +1,6 @@
+---
+name: wunderform
+---
+SilverStripe\Assets\File:
+  belongs_many_many:
+    WunderFormSubmissions: NoirAtelier\EdificePrime\Item\Form\WunderFormSubmission

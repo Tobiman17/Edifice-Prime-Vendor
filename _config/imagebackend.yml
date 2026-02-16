@@ -1,0 +1,16 @@
+---
+Name: imagebackend
+After:
+  - '#assetsimage'
+---
+SilverStripe\Core\Injector\Injector:
+  SilverStripe\Assets\Image_Backend:
+    class: 'NoirAtelier\EdificePrime\Image\WebpInterventionBackend'
+SilverStripe\Assets\Flysystem\PublicAssetAdapter:
+  server_configuration:
+    apache:
+      '.htaccess': 'NoirAtelier\EdificePrime\Image\PublicAssetAdapter_HTAccess'
+
+SilverStripe\Assets\File:
+  allowed_extensions:
+    - webp

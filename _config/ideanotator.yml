@@ -1,0 +1,5 @@
+SilverLeague\IDEAnnotator\DataObjectAnnotator:
+  enabled: true
+  enabled_modules:
+    - app
+    - noiratelier/edificeprime
